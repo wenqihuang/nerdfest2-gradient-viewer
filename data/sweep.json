@@ -1,0 +1,3829 @@
+{
+ "runs": {
+  "x_base": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.538606757763773,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.81895778002579,
+   "resistance_ohm": [
+    0.7344204853926809,
+    0.9597540434108899
+   ],
+   "inductance_uH": 112.87025290799257,
+   "efficiency": 0.800740869530364,
+   "max_dev_pct": 0.31171398678341494,
+   "rms_dev_pct": 0.09498919771641098,
+   "pitch_p1_mm": 3.0628613084651333,
+   "pitch_min_mm": 2.8635051279176196,
+   "eff_per_sqrt_ohm": 0.8700173613558717,
+   "eff2_per_uH": 0.005680734503704119,
+   "pcg_efficiency": 0.801139456624875
+  },
+  "x_levels12": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 12,
+    "thick": 0.0018
+   },
+   "runtime_s": 26.13838873896748,
+   "loops_per_group": [
+    6,
+    6,
+    6,
+    6
+   ],
+   "length_m": 11.922884269225186,
+   "resistance_ohm": [
+    0.31476414470754494,
+    0.41133950728826896
+   ],
+   "inductance_uH": 23.57968164609704,
+   "efficiency": 0.3341912436904676,
+   "max_dev_pct": 0.9586811073686021,
+   "rms_dev_pct": 0.2251272250774241,
+   "pitch_p1_mm": 2.855136462098091,
+   "pitch_min_mm": 0.21045623271026603,
+   "eff_per_sqrt_ohm": 0.5546394465579297,
+   "eff2_per_uH": 0.004736441697374131,
+   "pcg_efficiency": 0.33440592959824106
+  },
+  "x_levels16": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.9719049311243,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 15.89742237239753,
+   "resistance_ohm": [
+    0.4196919506312948,
+    0.5484610718477149
+   ],
+   "inductance_uH": 39.478960360821716,
+   "efficiency": 0.4516911342987455,
+   "max_dev_pct": 0.5114979531130064,
+   "rms_dev_pct": 0.14303924548484848,
+   "pitch_p1_mm": 2.922123670711883,
+   "pitch_min_mm": 0.2120140079199415,
+   "eff_per_sqrt_ohm": 0.649209044236975,
+   "eff2_per_uH": 0.005167939554116485,
+   "pcg_efficiency": 0.4519461884356271
+  },
+  "x_levels20": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.089058550074697,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 19.8748993088898,
+   "resistance_ohm": [
+    0.5246973417546906,
+    0.6856840261566981
+   ],
+   "inductance_uH": 59.645339844829486,
+   "efficiency": 0.5680749682002971,
+   "max_dev_pct": 0.4597000955447762,
+   "rms_dev_pct": 0.11426893684520652,
+   "pitch_p1_mm": 2.94579443117793,
+   "pitch_min_mm": 0.21296193719311177,
+   "eff_per_sqrt_ohm": 0.7302297725530709,
+   "eff2_per_uH": 0.005410467445324541,
+   "pcg_efficiency": 0.5683753241558845
+  },
+  "x_levels24": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.68453990900889,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 23.83504272368202,
+   "resistance_ohm": [
+    0.6292451279052053,
+    0.8223089739670297
+   ],
+   "inductance_uH": 84.05509995987161,
+   "efficiency": 0.68416415577004,
+   "max_dev_pct": 0.3244384669097039,
+   "rms_dev_pct": 0.09769355052294124,
+   "pitch_p1_mm": 3.0514165897895826,
+   "pitch_min_mm": 2.860752648466041,
+   "eff_per_sqrt_ohm": 0.8030797985123035,
+   "eff2_per_uH": 0.005568735178043877,
+   "pcg_efficiency": 0.6845073246574355
+  },
+  "x_levels28": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.118096521124244,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.81895778002579,
+   "resistance_ohm": [
+    0.7344204853926809,
+    0.9597540434108899
+   ],
+   "inductance_uH": 112.87025290799257,
+   "efficiency": 0.800740869530364,
+   "max_dev_pct": 0.31171398678341494,
+   "rms_dev_pct": 0.09498919771641098,
+   "pitch_p1_mm": 3.0628613084651333,
+   "pitch_min_mm": 2.8635051279176196,
+   "eff_per_sqrt_ohm": 0.8700173613558717,
+   "eff2_per_uH": 0.005680734503704119,
+   "pcg_efficiency": 0.801139456624875
+  },
+  "x_levels32": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.205757960211486,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 31.805664393930662,
+   "resistance_ohm": [
+    0.8396695399997695,
+    1.0972954215906079
+   ],
+   "inductance_uH": 146.10189321400333,
+   "efficiency": 0.9173967033327702,
+   "max_dev_pct": 0.3314971985741803,
+   "rms_dev_pct": 0.08781420751982791,
+   "pitch_p1_mm": 2.9623823954073174,
+   "pitch_min_mm": 0.30251277085087963,
+   "eff_per_sqrt_ohm": 0.9322047051815179,
+   "eff2_per_uH": 0.005760477792392966,
+   "pcg_efficiency": 0.9178501280061705
+  },
+  "x_levels36": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 36,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.50658176606521,
+   "loops_per_group": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "length_m": 35.78862448076833,
+   "resistance_ohm": [
+    0.9448196862922839,
+    1.2347075445865074
+   ],
+   "inductance_uH": 183.69427034796954,
+   "efficiency": 1.0337063574426633,
+   "max_dev_pct": 0.32560829127046553,
+   "rms_dev_pct": 0.09398300129859569,
+   "pitch_p1_mm": 2.5697744417996735,
+   "pitch_min_mm": 0.28672210830428096,
+   "eff_per_sqrt_ohm": 0.9902184988251889,
+   "eff2_per_uH": 0.005816995986827688,
+   "pcg_efficiency": 1.034216306596418
+  },
+  "x_levels40": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.16763142403215,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 39.78407561242295,
+   "resistance_ohm": [
+    1.050299596167966,
+    1.372550608628592
+   ],
+   "inductance_uH": 225.68505486852894,
+   "efficiency": 1.1501607979932864,
+   "max_dev_pct": 0.3190234796684707,
+   "rms_dev_pct": 0.0923977046467656,
+   "pitch_p1_mm": 2.2700355696504424,
+   "pitch_min_mm": 0.26998782868775684,
+   "eff_per_sqrt_ohm": 1.0449855299296158,
+   "eff2_per_uH": 0.005861574936856944,
+   "pcg_efficiency": 1.1507250406969811
+  },
+  "x_levels48": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 48,
+    "thick": 0.0018
+   },
+   "runtime_s": 29.504215797875077,
+   "loops_per_group": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "length_m": 47.76781687669967,
+   "resistance_ohm": [
+    1.2610703655448712,
+    1.6479896822461386
+   ],
+   "inductance_uH": 322.88250128590175,
+   "efficiency": 1.3826358313444518,
+   "max_dev_pct": 0.2774458548331934,
+   "rms_dev_pct": 0.08652633177870546,
+   "pitch_p1_mm": 1.8674965191995456,
+   "pitch_min_mm": 1.3438798253294924,
+   "eff_per_sqrt_ohm": 1.1464271495611797,
+   "eff2_per_uH": 0.0059206734168131105,
+   "pcg_efficiency": 1.383306183000257
+  },
+  "x_mesh30": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 30,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 2.7647755523212254,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.605592945016593,
+   "resistance_ohm": [
+    0.755187653748438,
+    0.9868929566030725
+   ],
+   "inductance_uH": 121.88921360885234,
+   "efficiency": 1.1019459448059643,
+   "max_dev_pct": 4.445388456724406,
+   "rms_dev_pct": 1.1533992920415095,
+   "pitch_p1_mm": 2.870509212703615,
+   "pitch_min_mm": 0.06131768180192419,
+   "eff_per_sqrt_ohm": 1.1807043556069314,
+   "eff2_per_uH": 0.00996220116056373,
+   "pcg_efficiency": 1.1043815104283818
+  },
+  "x_mesh40": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 40,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 4.723637867253274,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.212620658197206,
+   "resistance_ohm": [
+    0.7448131853764063,
+    0.9733354127078037
+   ],
+   "inductance_uH": 117.58059307716442,
+   "efficiency": 0.9490136771833049,
+   "max_dev_pct": 1.5249752600072284,
+   "rms_dev_pct": 0.30553346957890404,
+   "pitch_p1_mm": 2.9383090925451083,
+   "pitch_min_mm": 1.482734049149433,
+   "eff_per_sqrt_ohm": 1.023898975173976,
+   "eff2_per_uH": 0.00765965654629693,
+   "pcg_efficiency": 0.9501547542217247
+  },
+  "x_mesh50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 50,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.968108261935413,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.02712355471291,
+   "resistance_ohm": [
+    0.7399160618444208,
+    0.9669357626375955
+   ],
+   "inductance_uH": 114.8781115847381,
+   "efficiency": 0.8554211945208513,
+   "max_dev_pct": 0.7086593374253121,
+   "rms_dev_pct": 0.15600557716097407,
+   "pitch_p1_mm": 3.1033734897335323,
+   "pitch_min_mm": 0.24600775112412257,
+   "eff_per_sqrt_ohm": 0.9259703784173464,
+   "eff2_per_uH": 0.0063697549510614935,
+   "pcg_efficiency": 0.8560476789097915
+  },
+  "x_mesh60": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.501776417251676,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.81895778002579,
+   "resistance_ohm": [
+    0.7344204853926809,
+    0.9597540434108899
+   ],
+   "inductance_uH": 112.87025290799257,
+   "efficiency": 0.800740869530364,
+   "max_dev_pct": 0.31171398678341494,
+   "rms_dev_pct": 0.09498919771641098,
+   "pitch_p1_mm": 3.0628613084651333,
+   "pitch_min_mm": 2.8635051279176196,
+   "eff_per_sqrt_ohm": 0.8700173613558717,
+   "eff2_per_uH": 0.005680734503704119,
+   "pcg_efficiency": 0.801139456624875
+  },
+  "x_mesh70": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 70,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 35.43176168575883,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.710126612966327,
+   "resistance_ohm": [
+    0.731547342582311,
+    0.9559993681473383
+   ],
+   "inductance_uH": 111.57705468209305,
+   "efficiency": 0.7678719390864659,
+   "max_dev_pct": 0.2538298323584232,
+   "rms_dev_pct": 0.0771253736033398,
+   "pitch_p1_mm": 3.0980691349010163,
+   "pitch_min_mm": 0.23831510752610555,
+   "eff_per_sqrt_ohm": 0.8359415142747034,
+   "eff2_per_uH": 0.005284485385605346,
+   "pcg_efficiency": 0.7681531343470683
+  },
+  "x_mesh80": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 80,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 55.88678595982492,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.549582610181993,
+   "resistance_ohm": [
+    0.7273089809088046,
+    0.9504606000512789
+   ],
+   "inductance_uH": 109.94302577989912,
+   "efficiency": 0.7310875541859685,
+   "max_dev_pct": 0.21990948980877964,
+   "rms_dev_pct": 0.060980600911827776,
+   "pitch_p1_mm": 3.0200695623255127,
+   "pitch_min_mm": 2.383383197387459,
+   "eff_per_sqrt_ohm": 0.7982119594682959,
+   "eff2_per_uH": 0.004861509023370376,
+   "pcg_efficiency": 0.7313167570875334
+  },
+  "x_mesh90": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 90,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 74.09499658504501,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.51731563617329,
+   "resistance_ohm": [
+    0.7264571327949748,
+    0.9493473894479786
+   ],
+   "inductance_uH": 109.33323573408863,
+   "efficiency": 0.7067467410105495,
+   "max_dev_pct": 0.276741495086307,
+   "rms_dev_pct": 0.06179777365988139,
+   "pitch_p1_mm": 3.0743591369574683,
+   "pitch_min_mm": 2.4823910972683203,
+   "eff_per_sqrt_ohm": 0.772088587997734,
+   "eff2_per_uH": 0.004568518919021603,
+   "pcg_efficiency": 0.7069350204415614
+  },
+  "x_smooth0": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 0,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 26.550367707852274,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.972217527129573,
+   "resistance_ohm": [
+    0.7384665427162207,
+    0.9650415046859704
+   ],
+   "inductance_uH": 113.56859365682345,
+   "efficiency": 0.8023465432075715,
+   "max_dev_pct": 0.24293112719189475,
+   "rms_dev_pct": 0.04945267802393468,
+   "pitch_p1_mm": 3.194013120844732,
+   "pitch_min_mm": 3.043307399346076,
+   "eff_per_sqrt_ohm": 0.8693704791136767,
+   "eff2_per_uH": 0.005668468320937607,
+   "pcg_efficiency": 0.8031418155749025
+  },
+  "x_smooth1": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 1,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 25.5466340277344,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.972217527129573,
+   "resistance_ohm": [
+    0.7384665427162207,
+    0.9650415046859704
+   ],
+   "inductance_uH": 113.56859365682345,
+   "efficiency": 0.8023465432075715,
+   "max_dev_pct": 0.24293112719189475,
+   "rms_dev_pct": 0.04945267802393468,
+   "pitch_p1_mm": 3.194013120844732,
+   "pitch_min_mm": 3.043307399346076,
+   "eff_per_sqrt_ohm": 0.8693704791136767,
+   "eff2_per_uH": 0.005668468320937607,
+   "pcg_efficiency": 0.8031418155749025
+  },
+  "x_smooth2": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 26.030773304402828,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.81895778002579,
+   "resistance_ohm": [
+    0.7344204853926809,
+    0.9597540434108899
+   ],
+   "inductance_uH": 112.87025290799257,
+   "efficiency": 0.800740869530364,
+   "max_dev_pct": 0.31171398678341494,
+   "rms_dev_pct": 0.09498919771641098,
+   "pitch_p1_mm": 3.0628613084651333,
+   "pitch_min_mm": 2.8635051279176196,
+   "eff_per_sqrt_ohm": 0.8700173613558717,
+   "eff2_per_uH": 0.005680734503704119,
+   "pcg_efficiency": 0.801139456624875
+  },
+  "x_smooth3": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 3,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 25.545915434136987,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.618285884385575,
+   "resistance_ohm": [
+    0.7291227473477792,
+    0.9528308630113024
+   ],
+   "inductance_uH": 111.65704102398009,
+   "efficiency": 0.7987082566421412,
+   "max_dev_pct": 0.6183781725024696,
+   "rms_dev_pct": 0.22110156389150892,
+   "pitch_p1_mm": 2.856759466104832,
+   "pitch_min_mm": 0.32793800007819845,
+   "eff_per_sqrt_ohm": 0.8709558991964674,
+   "eff2_per_uH": 0.005713342153598017,
+   "pcg_efficiency": 0.7990908783533452
+  },
+  "x_smooth4": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 4,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 26.751236085314304,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.340572810529025,
+   "resistance_ohm": [
+    0.7217911221979663,
+    0.9432497619632515
+   ],
+   "inductance_uH": 110.00123936558519,
+   "efficiency": 0.7953722537132841,
+   "max_dev_pct": 1.1822780574572058,
+   "rms_dev_pct": 0.4279580739164006,
+   "pitch_p1_mm": 2.4404718485835737,
+   "pitch_min_mm": 1.4842288349342876,
+   "eff_per_sqrt_ohm": 0.8717119178750151,
+   "eff2_per_uH": 0.005750999039878712,
+   "pcg_efficiency": 0.7957567821876234
+  },
+  "x_smooth6": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 6,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "error": "TypeError(\"'NoneType' object is not subscriptable\")"
+  },
+  "x_smooth8": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 8,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "error": "TypeError(\"'NoneType' object is not subscriptable\")"
+  },
+  "x_tik100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.210617708973587,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.5263389698759,
+   "resistance_ohm": [
+    0.7266953488047238,
+    0.9496586944607187
+   ],
+   "inductance_uH": 110.0056340509701,
+   "efficiency": 0.7412384471264439,
+   "max_dev_pct": 0.2556520220617845,
+   "rms_dev_pct": 0.08509328511343298,
+   "pitch_p1_mm": 2.992048755401044,
+   "pitch_min_mm": 2.668420307785255,
+   "eff_per_sqrt_ohm": 0.8096364691709841,
+   "eff2_per_uH": 0.004994602687748216,
+   "pcg_efficiency": 0.741595405137697
+  },
+  "x_tik1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.28523736912757,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.194587369496105,
+   "resistance_ohm": [
+    0.7443371065546972,
+    0.9727132642476157
+   ],
+   "inductance_uH": 117.12378532758181,
+   "efficiency": 0.9045867536772513,
+   "max_dev_pct": 0.9889089391284283,
+   "rms_dev_pct": 0.19493835748996513,
+   "pitch_p1_mm": 3.0973281393896577,
+   "pitch_min_mm": 2.8539123092549947,
+   "eff_per_sqrt_ohm": 0.9762784520180445,
+   "eff2_per_uH": 0.006986430575478076,
+   "pcg_efficiency": 0.9051674064031482
+  },
+  "x_tik200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.115455257240683,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.682479944202203,
+   "resistance_ohm": [
+    0.7308174705269381,
+    0.955045558074976
+   ],
+   "inductance_uH": 111.60890665720011,
+   "efficiency": 0.7770140248846181,
+   "max_dev_pct": 0.27555493975566653,
+   "rms_dev_pct": 0.09053232743837768,
+   "pitch_p1_mm": 3.021493199059755,
+   "pitch_min_mm": 2.0887528534638498,
+   "eff_per_sqrt_ohm": 0.8463163133838033,
+   "eff2_per_uH": 0.005409521631833357,
+   "pcg_efficiency": 0.7773787540059337
+  },
+  "x_tik25": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 25.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 26.79782187892124,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.317485979144998,
+   "resistance_ohm": [
+    0.7211816298494279,
+    0.9424532662805025
+   ],
+   "inductance_uH": 107.75996209614367,
+   "efficiency": 0.6884635539213364,
+   "max_dev_pct": 0.3142868708915188,
+   "rms_dev_pct": 0.08636107611546298,
+   "pitch_p1_mm": 2.9301197517248085,
+   "pitch_min_mm": 2.4041067803060585,
+   "eff_per_sqrt_ohm": 0.7548609190463845,
+   "eff2_per_uH": 0.004398498810301261,
+   "pcg_efficiency": 0.6888019115894464
+  },
+  "x_tik3000": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 3000.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 28.496501856017858,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.386549919125688,
+   "resistance_ohm": [
+    0.7494049178649181,
+    0.9793359722098364
+   ],
+   "inductance_uH": 119.31832918027463,
+   "efficiency": 0.9593463161754437,
+   "max_dev_pct": 1.4916899347955301,
+   "rms_dev_pct": 0.27846642677156475,
+   "pitch_p1_mm": 3.0996770682299095,
+   "pitch_min_mm": 2.8543224819472934,
+   "eff_per_sqrt_ohm": 1.0318711204914173,
+   "eff2_per_uH": 0.007713361062648398,
+   "pcg_efficiency": 0.9600414935684929
+  },
+  "x_tik350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.46917064487934,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.81895778002579,
+   "resistance_ohm": [
+    0.7344204853926809,
+    0.9597540434108899
+   ],
+   "inductance_uH": 112.87025290799257,
+   "efficiency": 0.800740869530364,
+   "max_dev_pct": 0.31171398678341494,
+   "rms_dev_pct": 0.09498919771641098,
+   "pitch_p1_mm": 3.0628613084651333,
+   "pitch_min_mm": 2.8635051279176196,
+   "eff_per_sqrt_ohm": 0.8700173613558717,
+   "eff2_per_uH": 0.005680734503704119,
+   "pcg_efficiency": 0.801139456624875
+  },
+  "x_tik50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.236660346854478,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.40215167727072,
+   "resistance_ohm": [
+    0.723416804279947,
+    0.9453742328658399
+   ],
+   "inductance_uH": 108.59610284236165,
+   "efficiency": 0.708954227341556,
+   "max_dev_pct": 0.3860361258102198,
+   "rms_dev_pct": 0.08694163493935453,
+   "pitch_p1_mm": 2.9421830512692995,
+   "pitch_min_mm": 0.21285848935884083,
+   "eff_per_sqrt_ohm": 0.7761259688957339,
+   "eff2_per_uH": 0.004628306940213696,
+   "pcg_efficiency": 0.7092909832806968
+  },
+  "x_tik700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.477904425002635,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.927449727001083,
+   "resistance_ohm": [
+    0.7372846727928286,
+    0.9634970155815374
+   ],
+   "inductance_uH": 114.15803476862725,
+   "efficiency": 0.8362729799557219,
+   "max_dev_pct": 0.5317730843289007,
+   "rms_dev_pct": 0.11532339172991536,
+   "pitch_p1_mm": 3.07313982282045,
+   "pitch_min_mm": 2.8408988868127123,
+   "eff_per_sqrt_ohm": 0.9068569320008246,
+   "eff2_per_uH": 0.006126178489507585,
+   "pcg_efficiency": 0.8367346053527348
+  },
+  "xg_l16_t100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 21.444766718894243,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 15.739538975642018,
+   "resistance_ohm": [
+    0.4155238289569493,
+    0.5430140946596497
+   ],
+   "inductance_uH": 38.5021151720088,
+   "efficiency": 0.41762451650253285,
+   "max_dev_pct": 0.5856654755223302,
+   "rms_dev_pct": 0.16219818837686273,
+   "pitch_p1_mm": 2.9394514732204775,
+   "pitch_min_mm": 0.2696177857606386,
+   "eff_per_sqrt_ohm": 0.6032486152805755,
+   "eff2_per_uH": 0.004529887150479756,
+   "pcg_efficiency": 0.4178542731113083
+  },
+  "xg_l16_t1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 20.579993596300483,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 16.099331768778935,
+   "resistance_ohm": [
+    0.4250223586957639,
+    0.5554269460228733
+   ],
+   "inductance_uH": 40.86086330969422,
+   "efficiency": 0.5099323074539073,
+   "max_dev_pct": 1.077567916297739,
+   "rms_dev_pct": 0.22084537551981726,
+   "pitch_p1_mm": 2.9068726855060154,
+   "pitch_min_mm": 0.30644949252845827,
+   "eff_per_sqrt_ohm": 0.7283077888995123,
+   "eff2_per_uH": 0.006363814592325905,
+   "pcg_efficiency": 0.5103003968865503
+  },
+  "xg_l16_t200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 21.290404548868537,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 15.821966157090763,
+   "resistance_ohm": [
+    0.41769990654719613,
+    0.5458578324196314
+   ],
+   "inductance_uH": 39.038785027585746,
+   "efficiency": 0.4378474581637464,
+   "max_dev_pct": 0.5156234019384098,
+   "rms_dev_pct": 0.14068562096112147,
+   "pitch_p1_mm": 2.952230186863516,
+   "pitch_min_mm": 2.8690603492235938,
+   "eff_per_sqrt_ohm": 0.6308105654831551,
+   "eff2_per_uH": 0.0049107674966059126,
+   "pcg_efficiency": 0.43809153813616186
+  },
+  "xg_l16_t350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 21.437382590025663,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 15.89742237239753,
+   "resistance_ohm": [
+    0.4196919506312948,
+    0.5484610718477149
+   ],
+   "inductance_uH": 39.478960360821716,
+   "efficiency": 0.4516911342987455,
+   "max_dev_pct": 0.5114979531130064,
+   "rms_dev_pct": 0.14303924548484848,
+   "pitch_p1_mm": 2.922123670711883,
+   "pitch_min_mm": 0.2120140079199415,
+   "eff_per_sqrt_ohm": 0.649209044236975,
+   "eff2_per_uH": 0.005167939554116485,
+   "pcg_efficiency": 0.4519461884356271
+  },
+  "xg_l16_t50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 22.072227825876325,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 15.669922365702412,
+   "resistance_ohm": [
+    0.41368595045454365,
+    0.5406123216167332
+   ],
+   "inductance_uH": 38.03185246993693,
+   "efficiency": 0.3988695741001575,
+   "max_dev_pct": 0.7499780174839222,
+   "rms_dev_pct": 0.16215168975754,
+   "pitch_p1_mm": 2.9349566174437935,
+   "pitch_min_mm": 0.15838508209170596,
+   "eff_per_sqrt_ohm": 0.5774359764132072,
+   "eff2_per_uH": 0.004183255003647338,
+   "pcg_efficiency": 0.3990919688275485
+  },
+  "xg_l16_t700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 16,
+    "thick": 0.0018
+   },
+   "runtime_s": 21.514966507907957,
+   "loops_per_group": [
+    8,
+    8,
+    8,
+    8
+   ],
+   "length_m": 15.957002997387,
+   "resistance_ohm": [
+    0.4212648791310168,
+    0.5505166034098515
+   ],
+   "inductance_uH": 39.86689098655089,
+   "efficiency": 0.47163233694880996,
+   "max_dev_pct": 0.6582911762891867,
+   "rms_dev_pct": 0.14112193388386568,
+   "pitch_p1_mm": 2.9612103592088617,
+   "pitch_min_mm": 0.24776232340107943,
+   "eff_per_sqrt_ohm": 0.6766035351345294,
+   "eff2_per_uH": 0.0055794935534560506,
+   "pcg_efficiency": 0.47191345711906835
+  },
+  "xg_l20_t100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 16.347339438740164,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 19.667498013596273,
+   "resistance_ohm": [
+    0.5192219475589416,
+    0.6785286814690714
+   ],
+   "inductance_uH": 58.10783242704981,
+   "efficiency": 0.5257865508447175,
+   "max_dev_pct": 0.42779186250832113,
+   "rms_dev_pct": 0.12712904649764803,
+   "pitch_p1_mm": 3.0036524753949623,
+   "pitch_min_mm": 0.16882732495571187,
+   "eff_per_sqrt_ohm": 0.679424599537099,
+   "eff2_per_uH": 0.00475755996226928,
+   "pcg_efficiency": 0.526058126401835
+  },
+  "xg_l20_t1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 14.410957520827651,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 20.139577222762004,
+   "resistance_ohm": [
+    0.5316848386809169,
+    0.6948154141852891
+   ],
+   "inductance_uH": 61.81254743344269,
+   "efficiency": 0.6418052322992089,
+   "max_dev_pct": 1.0581659685766551,
+   "rms_dev_pct": 0.20642682344914903,
+   "pitch_p1_mm": 2.93803837882457,
+   "pitch_min_mm": 0.24822638690293863,
+   "eff_per_sqrt_ohm": 0.8195669377189578,
+   "eff2_per_uH": 0.006663921376969203,
+   "pcg_efficiency": 0.6422439382007178
+  },
+  "xg_l20_t200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 14.598408390302211,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 19.777789202490375,
+   "resistance_ohm": [
+    0.5221336349457459,
+    0.682333727485918
+   ],
+   "inductance_uH": 58.95807552015633,
+   "efficiency": 0.5512497670387686,
+   "max_dev_pct": 0.46000345251664426,
+   "rms_dev_pct": 0.10681721565352671,
+   "pitch_p1_mm": 2.959862975921898,
+   "pitch_min_mm": 0.17780962738505227,
+   "eff_per_sqrt_ohm": 0.7103393909634256,
+   "eff2_per_uH": 0.005154108287615473,
+   "pcg_efficiency": 0.5515313400128151
+  },
+  "xg_l20_t350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 12.287524813320488,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 19.8748993088898,
+   "resistance_ohm": [
+    0.5246973417546906,
+    0.6856840261566981
+   ],
+   "inductance_uH": 59.645339844829486,
+   "efficiency": 0.5680749682002971,
+   "max_dev_pct": 0.4597000955447762,
+   "rms_dev_pct": 0.11426893684520652,
+   "pitch_p1_mm": 2.94579443117793,
+   "pitch_min_mm": 0.21296193719311177,
+   "eff_per_sqrt_ohm": 0.7302297725530709,
+   "eff2_per_uH": 0.005410467445324541,
+   "pcg_efficiency": 0.5683753241558845
+  },
+  "xg_l20_t50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 20.53770317323506,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 19.586124373798786,
+   "resistance_ohm": [
+    0.517073683468288,
+    0.6757212908960581
+   ],
+   "inductance_uH": 57.4261200239999,
+   "efficiency": 0.5025048546708015,
+   "max_dev_pct": 0.5106850264360069,
+   "rms_dev_pct": 0.1357126990111728,
+   "pitch_p1_mm": 2.971718283411337,
+   "pitch_min_mm": 0.20626079236334174,
+   "eff_per_sqrt_ohm": 0.6506873434400593,
+   "eff2_per_uH": 0.004397147654450488,
+   "pcg_efficiency": 0.502765486344128
+  },
+  "xg_l20_t700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 20,
+    "thick": 0.0018
+   },
+   "runtime_s": 12.795217589940876,
+   "loops_per_group": [
+    10,
+    10,
+    10,
+    10
+   ],
+   "length_m": 19.94576714730534,
+   "resistance_ohm": [
+    0.526568252688861,
+    0.6881289665820343
+   ],
+   "inductance_uH": 60.23232561752639,
+   "efficiency": 0.593479160292674,
+   "max_dev_pct": 0.6107903791515714,
+   "rms_dev_pct": 0.1292271975409952,
+   "pitch_p1_mm": 2.9497729749418102,
+   "pitch_min_mm": 0.2206813969871035,
+   "eff_per_sqrt_ohm": 0.7615290109565436,
+   "eff2_per_uH": 0.005847649249644932,
+   "pcg_efficiency": 0.5938234427220926
+  },
+  "xg_l24_t100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 20.144048624206334,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 23.584991508616596,
+   "resistance_ohm": [
+    0.6226437758274781,
+    0.8136822070472727
+   ],
+   "inductance_uH": 81.90393809437816,
+   "efficiency": 0.63361142813977,
+   "max_dev_pct": 0.39182387944786096,
+   "rms_dev_pct": 0.09489707057229316,
+   "pitch_p1_mm": 3.0171474751683296,
+   "pitch_min_mm": 0.2939171313761412,
+   "eff_per_sqrt_ohm": 0.7476726445725618,
+   "eff2_per_uH": 0.004901637835859752,
+   "pcg_efficiency": 0.6339156343516943
+  },
+  "xg_l24_t1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.423585309647024,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 24.164991791291765,
+   "resistance_ohm": [
+    0.6379557832901026,
+    0.833692216799566
+   ],
+   "inductance_uH": 87.2088160883676,
+   "efficiency": 0.7733528503589695,
+   "max_dev_pct": 1.037602917143613,
+   "rms_dev_pct": 0.19504664675167624,
+   "pitch_p1_mm": 3.0478389062729714,
+   "pitch_min_mm": 0.27833806678745265,
+   "eff_per_sqrt_ohm": 0.9015518649448643,
+   "eff2_per_uH": 0.00685796067397958,
+   "pcg_efficiency": 0.7738539448883046
+  },
+  "xg_l24_t200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.08654231298715,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 23.724244849061897,
+   "resistance_ohm": [
+    0.6263200640152341,
+    0.8184864472926355
+   ],
+   "inductance_uH": 83.14651317659914,
+   "efficiency": 0.6642454711704532,
+   "max_dev_pct": 0.3805878399403296,
+   "rms_dev_pct": 0.09745326303579273,
+   "pitch_p1_mm": 3.012739914489196,
+   "pitch_min_mm": 0.3300405516485719,
+   "eff_per_sqrt_ohm": 0.7815175854177712,
+   "eff2_per_uH": 0.005306561022388554,
+   "pcg_efficiency": 0.6645690318808455
+  },
+  "xg_l24_t350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.21670215483755,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 23.83504272368202,
+   "resistance_ohm": [
+    0.6292451279052053,
+    0.8223089739670297
+   ],
+   "inductance_uH": 84.05509995987161,
+   "efficiency": 0.68416415577004,
+   "max_dev_pct": 0.3244384669097039,
+   "rms_dev_pct": 0.09769355052294124,
+   "pitch_p1_mm": 3.0514165897895826,
+   "pitch_min_mm": 2.860752648466041,
+   "eff_per_sqrt_ohm": 0.8030797985123035,
+   "eff2_per_uH": 0.005568735178043877,
+   "pcg_efficiency": 0.6845073246574355
+  },
+  "xg_l24_t50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.57233950588852,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 23.483396043543436,
+   "resistance_ohm": [
+    0.6199616555495467,
+    0.8101771635022487
+   ],
+   "inductance_uH": 80.90204841169644,
+   "efficiency": 0.6058804178880215,
+   "max_dev_pct": 0.3821223984801888,
+   "rms_dev_pct": 0.11238881190186925,
+   "pitch_p1_mm": 2.9955998698044346,
+   "pitch_min_mm": 0.2802722200310895,
+   "eff_per_sqrt_ohm": 0.7164944267128099,
+   "eff2_per_uH": 0.004537475725115154,
+   "pcg_efficiency": 0.606181751213566
+  },
+  "xg_l24_t700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 24,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.576407692860812,
+   "loops_per_group": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "length_m": 23.93150297295914,
+   "resistance_ohm": [
+    0.6317916784861213,
+    0.8256368525670904
+   ],
+   "inductance_uH": 84.95588229063429,
+   "efficiency": 0.7146094219998526,
+   "max_dev_pct": 0.5384435198490662,
+   "rms_dev_pct": 0.11866728881741916,
+   "pitch_p1_mm": 3.0471126921943608,
+   "pitch_min_mm": 2.699687047941499,
+   "eff_per_sqrt_ohm": 0.8371245958189064,
+   "eff2_per_uH": 0.006010962540109601,
+   "pcg_efficiency": 0.7150049868541282
+  },
+  "xg_l28_t100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 20.231782282236964,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.5263389698759,
+   "resistance_ohm": [
+    0.7266953488047238,
+    0.9496586944607187
+   ],
+   "inductance_uH": 110.0056340509701,
+   "efficiency": 0.7412384471264439,
+   "max_dev_pct": 0.2556520220617845,
+   "rms_dev_pct": 0.08509328511343298,
+   "pitch_p1_mm": 2.992048755401044,
+   "pitch_min_mm": 2.668420307785255,
+   "eff_per_sqrt_ohm": 0.8096364691709841,
+   "eff2_per_uH": 0.004994602687748216,
+   "pcg_efficiency": 0.741595405137697
+  },
+  "xg_l28_t1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.943263154942542,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.194587369496105,
+   "resistance_ohm": [
+    0.7443371065546972,
+    0.9727132642476157
+   ],
+   "inductance_uH": 117.12378532758181,
+   "efficiency": 0.9045867536772513,
+   "max_dev_pct": 0.9889089391284283,
+   "rms_dev_pct": 0.19493835748996513,
+   "pitch_p1_mm": 3.0973281393896577,
+   "pitch_min_mm": 2.8539123092549947,
+   "eff_per_sqrt_ohm": 0.9762784520180445,
+   "eff2_per_uH": 0.006986430575478076,
+   "pcg_efficiency": 0.9051674064031482
+  },
+  "xg_l28_t200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 21.063784232828766,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.682479944202203,
+   "resistance_ohm": [
+    0.7308174705269381,
+    0.955045558074976
+   ],
+   "inductance_uH": 111.60890665720011,
+   "efficiency": 0.7770140248846181,
+   "max_dev_pct": 0.27555493975566653,
+   "rms_dev_pct": 0.09053232743837768,
+   "pitch_p1_mm": 3.021493199059755,
+   "pitch_min_mm": 2.0887528534638498,
+   "eff_per_sqrt_ohm": 0.8463163133838033,
+   "eff2_per_uH": 0.005409521631833357,
+   "pcg_efficiency": 0.7773787540059337
+  },
+  "xg_l28_t350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 20.218912641052157,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.81895778002579,
+   "resistance_ohm": [
+    0.7344204853926809,
+    0.9597540434108899
+   ],
+   "inductance_uH": 112.87025290799257,
+   "efficiency": 0.800740869530364,
+   "max_dev_pct": 0.31171398678341494,
+   "rms_dev_pct": 0.09498919771641098,
+   "pitch_p1_mm": 3.0628613084651333,
+   "pitch_min_mm": 2.8635051279176196,
+   "eff_per_sqrt_ohm": 0.8700173613558717,
+   "eff2_per_uH": 0.005680734503704119,
+   "pcg_efficiency": 0.801139456624875
+  },
+  "xg_l28_t50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 19.48765965225175,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.40215167727072,
+   "resistance_ohm": [
+    0.723416804279947,
+    0.9453742328658399
+   ],
+   "inductance_uH": 108.59610284236165,
+   "efficiency": 0.708954227341556,
+   "max_dev_pct": 0.3860361258102198,
+   "rms_dev_pct": 0.08694163493935453,
+   "pitch_p1_mm": 2.9421830512692995,
+   "pitch_min_mm": 0.21285848935884083,
+   "eff_per_sqrt_ohm": 0.7761259688957339,
+   "eff2_per_uH": 0.004628306940213696,
+   "pcg_efficiency": 0.7092909832806968
+  },
+  "xg_l28_t700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 20.5003071539104,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 27.927449727001083,
+   "resistance_ohm": [
+    0.7372846727928286,
+    0.9634970155815374
+   ],
+   "inductance_uH": 114.15803476862725,
+   "efficiency": 0.8362729799557219,
+   "max_dev_pct": 0.5317730843289007,
+   "rms_dev_pct": 0.11532339172991536,
+   "pitch_p1_mm": 3.07313982282045,
+   "pitch_min_mm": 2.8408988868127123,
+   "eff_per_sqrt_ohm": 0.9068569320008246,
+   "eff2_per_uH": 0.006126178489507585,
+   "pcg_efficiency": 0.8367346053527348
+  },
+  "xg_l32_t100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 14.750965593382716,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 31.4676106415192,
+   "resistance_ohm": [
+    0.8307449209361069,
+    1.0856325671324125
+   ],
+   "inductance_uH": 142.31706160587598,
+   "efficiency": 0.8490578345411627,
+   "max_dev_pct": 0.2349734696217342,
+   "rms_dev_pct": 0.08065442847475446,
+   "pitch_p1_mm": 2.632558465932402,
+   "pitch_min_mm": 2.2263629312226274,
+   "eff_per_sqrt_ohm": 0.8673846681159948,
+   "eff2_per_uH": 0.005065444706778319,
+   "pcg_efficiency": 0.8494569642787786
+  },
+  "xg_l32_t1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 13.829056994058192,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 32.23737710830093,
+   "resistance_ohm": [
+    0.8510667556591446,
+    1.1121895102363824
+   ],
+   "inductance_uH": 151.6342179308942,
+   "efficiency": 1.0362105779194395,
+   "max_dev_pct": 0.9861542360738486,
+   "rms_dev_pct": 0.19227751285527364,
+   "pitch_p1_mm": 3.053423848098915,
+   "pitch_min_mm": 2.786813115994718,
+   "eff_per_sqrt_ohm": 1.045862335511972,
+   "eff2_per_uH": 0.00708106901228245,
+   "pcg_efficiency": 1.036870754807823
+  },
+  "xg_l32_t200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 17.807012651115656,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 31.648691594169794,
+   "resistance_ohm": [
+    0.8355254580860826,
+    1.091879859998858
+   ],
+   "inductance_uH": 144.44589943279817,
+   "efficiency": 0.890362514944736,
+   "max_dev_pct": 0.3089799171174639,
+   "rms_dev_pct": 0.08491183041318612,
+   "pitch_p1_mm": 2.899820322269451,
+   "pitch_min_mm": 0.2265825751690434,
+   "eff_per_sqrt_ohm": 0.9069750472358324,
+   "eff2_per_uH": 0.0054881821576910255,
+   "pcg_efficiency": 0.8907822834352696
+  },
+  "xg_l32_t350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 16.981251372024417,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 31.805664393930662,
+   "resistance_ohm": [
+    0.8396695399997695,
+    1.0972954215906079
+   ],
+   "inductance_uH": 146.10189321400333,
+   "efficiency": 0.9173967033327702,
+   "max_dev_pct": 0.3314971985741803,
+   "rms_dev_pct": 0.08781420751982791,
+   "pitch_p1_mm": 2.9623823954073174,
+   "pitch_min_mm": 0.30251277085087963,
+   "eff_per_sqrt_ohm": 0.9322047051815179,
+   "eff2_per_uH": 0.005760477792392966,
+   "pcg_efficiency": 0.9178501280061705
+  },
+  "xg_l32_t50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 15.59849603800103,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 31.326976121743346,
+   "resistance_ohm": [
+    0.8270321696140244,
+    1.0807806762001455
+   ],
+   "inductance_uH": 140.5155534966724,
+   "efficiency": 0.8122086634391364,
+   "max_dev_pct": 0.36455906854751463,
+   "rms_dev_pct": 0.08501750477988829,
+   "pitch_p1_mm": 2.490376533242351,
+   "pitch_min_mm": 0.2468412882576043,
+   "eff_per_sqrt_ohm": 0.831600479512874,
+   "eff2_per_uH": 0.004694732337806367,
+   "pcg_efficiency": 0.8125894771724134
+  },
+  "xg_l32_t700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 32,
+    "thick": 0.0018
+   },
+   "runtime_s": 15.383223705925047,
+   "loops_per_group": [
+    16,
+    16,
+    16,
+    16
+   ],
+   "length_m": 31.92771708297215,
+   "resistance_ohm": [
+    0.8428917309904648,
+    1.1015062393625392
+   ],
+   "inductance_uH": 147.69007629754893,
+   "efficiency": 0.9584819956795395,
+   "max_dev_pct": 0.5544810357460789,
+   "rms_dev_pct": 0.11191327850279728,
+   "pitch_p1_mm": 3.0031078242810536,
+   "pitch_min_mm": 0.26400418087642497,
+   "eff_per_sqrt_ohm": 0.9720897810846306,
+   "eff2_per_uH": 0.006220375526050693,
+   "pcg_efficiency": 0.9589933096879322
+  },
+  "xg_l40_t100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 14.088058730121702,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 39.363745430933356,
+   "resistance_ohm": [
+    1.0392028793766406,
+    1.358049217367201
+   ],
+   "inductance_uH": 219.82354892809627,
+   "efficiency": 1.0649540277007574,
+   "max_dev_pct": 0.267380598327655,
+   "rms_dev_pct": 0.07542040489295904,
+   "pitch_p1_mm": 2.0690851233022203,
+   "pitch_min_mm": 0.18767798501530325,
+   "eff_per_sqrt_ohm": 0.9727225963654196,
+   "eff2_per_uH": 0.00515926108301998,
+   "pcg_efficiency": 1.0654433301418758
+  },
+  "xg_l40_t1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 13.97063812520355,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 40.32885859756788,
+   "resistance_ohm": [
+    1.064681866975792,
+    1.391345621616092
+   ],
+   "inductance_uH": 234.3266707729778,
+   "efficiency": 1.2996782764025157,
+   "max_dev_pct": 1.0081272253975475,
+   "rms_dev_pct": 0.1942726014395535,
+   "pitch_p1_mm": 2.5796422948690982,
+   "pitch_min_mm": 0.2767375895158072,
+   "eff_per_sqrt_ohm": 1.1728277850821538,
+   "eff2_per_uH": 0.00720858456521632,
+   "pcg_efficiency": 1.3005036919038626
+  },
+  "xg_l40_t200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 14.06336407084018,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 39.583741327545475,
+   "resistance_ohm": [
+    1.0450107710472005,
+    1.365639075800319
+   ],
+   "inductance_uH": 223.0870631789514,
+   "efficiency": 1.1162098179499094,
+   "max_dev_pct": 0.2748296954265773,
+   "rms_dev_pct": 0.08921430147138561,
+   "pitch_p1_mm": 2.1457076180786574,
+   "pitch_min_mm": 0.2567591369266175,
+   "eff_per_sqrt_ohm": 1.0167022149948164,
+   "eff2_per_uH": 0.005584924288901234,
+   "pcg_efficiency": 1.1167395074387654
+  },
+  "xg_l40_t350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 13.856581273954362,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 39.78407561242295,
+   "resistance_ohm": [
+    1.050299596167966,
+    1.372550608628592
+   ],
+   "inductance_uH": 225.68505486852894,
+   "efficiency": 1.1501607979932864,
+   "max_dev_pct": 0.3190234796684707,
+   "rms_dev_pct": 0.0923977046467656,
+   "pitch_p1_mm": 2.2700355696504424,
+   "pitch_min_mm": 0.26998782868775684,
+   "eff_per_sqrt_ohm": 1.0449855299296158,
+   "eff2_per_uH": 0.005861574936856944,
+   "pcg_efficiency": 1.1507250406969811
+  },
+  "xg_l40_t50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 13.926610206719488,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 39.18392847376308,
+   "resistance_ohm": [
+    1.0344557117073454,
+    1.3518455323448264
+   ],
+   "inductance_uH": 217.0750875665488,
+   "efficiency": 1.0179986201822793,
+   "max_dev_pct": 0.23841174909523632,
+   "rms_dev_pct": 0.0755685613351858,
+   "pitch_p1_mm": 1.9586712588342832,
+   "pitch_min_mm": 1.3734464895672496,
+   "eff_per_sqrt_ohm": 0.9319648940943435,
+   "eff2_per_uH": 0.004774021755837455,
+   "pcg_efficiency": 1.0184686614830343
+  },
+  "xg_l40_t700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "x",
+    "radius": 0.0947,
+    "levels": 40,
+    "thick": 0.0018
+   },
+   "runtime_s": 13.980167204979807,
+   "loops_per_group": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "length_m": 39.930427185939955,
+   "resistance_ohm": [
+    1.0541632777088148,
+    1.3775997379149285
+   ],
+   "inductance_uH": 228.13375920913344,
+   "efficiency": 1.2014555599864485,
+   "max_dev_pct": 0.528584181393534,
+   "rms_dev_pct": 0.11171247971714861,
+   "pitch_p1_mm": 2.379399297984279,
+   "pitch_min_mm": 0.3199466863687486,
+   "eff_per_sqrt_ohm": 1.0895874312154288,
+   "eff2_per_uH": 0.006327408392455752,
+   "pcg_efficiency": 1.2020971818658726
+  },
+  "y_base": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "y",
+    "radius": 0.1007,
+    "levels": 28,
+    "thick": 0.0018
+   },
+   "runtime_s": 27.706155919935554,
+   "loops_per_group": [
+    14,
+    14,
+    14,
+    14
+   ],
+   "length_m": 28.873332148100978,
+   "resistance_ohm": [
+    0.7622559687098658,
+    0.9961299591094839
+   ],
+   "inductance_uH": 116.42486629546703,
+   "efficiency": 0.7221730673748864,
+   "max_dev_pct": 0.37032337127350695,
+   "rms_dev_pct": 0.09467572373059796,
+   "pitch_p1_mm": 3.0204739189258856,
+   "pitch_min_mm": 2.4233137158673492,
+   "eff_per_sqrt_ohm": 0.7701923239718441,
+   "eff2_per_uH": 0.004479575161530231,
+   "pcg_efficiency": 0.7225255393488339
+  },
+  "z_base": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 25.541758339852095,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.640498125870536,
+   "resistance_ohm": [
+    0.6505091505229822,
+    0.8500971853425335
+   ],
+   "inductance_uH": 118.21569304492185,
+   "efficiency": 0.7461322795582578,
+   "max_dev_pct": 1.1769093180000052,
+   "rms_dev_pct": 0.23909357930398864,
+   "pitch_p1_mm": 3.274848767861293,
+   "pitch_min_mm": 3.0083305136981338,
+   "eff_per_sqrt_ohm": 0.8613852662376558,
+   "eff2_per_uH": 0.004709301821605458,
+   "pcg_efficiency": 0.746267065543335
+  },
+  "z_levels12": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 12,
+    "thick": 0.0009
+   },
+   "runtime_s": 26.719910661224276,
+   "loops_per_group": [
+    24
+   ],
+   "length_m": 16.636032801857272,
+   "resistance_ohm": [
+    0.43919126596903196,
+    0.573943131664076
+   ],
+   "inductance_uH": 54.91712763810594,
+   "efficiency": 0.5026394944404922,
+   "max_dev_pct": 1.8858154295016378,
+   "rms_dev_pct": 0.41706434175139395,
+   "pitch_p1_mm": 3.1076100658252392,
+   "pitch_min_mm": 3.012623593511182,
+   "eff_per_sqrt_ohm": 0.7062168532372599,
+   "eff2_per_uH": 0.0046005039272317486,
+   "pcg_efficiency": 0.5026839324179135
+  },
+  "z_levels16": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 16,
+    "thick": 0.0009
+   },
+   "runtime_s": 27.165186724159867,
+   "loops_per_group": [
+    32
+   ],
+   "length_m": 21.975299300419874,
+   "resistance_ohm": [
+    0.5801479015310846,
+    0.7581478258644857
+   ],
+   "inductance_uH": 94.38629993278886,
+   "efficiency": 0.6646642389630248,
+   "max_dev_pct": 1.3441127734413627,
+   "rms_dev_pct": 0.28369727052827426,
+   "pitch_p1_mm": 3.1571356243479056,
+   "pitch_min_mm": 2.858455432026088,
+   "eff_per_sqrt_ohm": 0.8125334803885165,
+   "eff2_per_uH": 0.004680536803231838,
+   "pcg_efficiency": 0.6647738345531444
+  },
+  "z_levels20": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 20,
+    "thick": 0.0009
+   },
+   "runtime_s": 25.610478369053453,
+   "loops_per_group": [
+    40
+   ],
+   "length_m": 27.312913798986518,
+   "resistance_ohm": [
+    0.7210609242932441,
+    0.942295526065035
+   ],
+   "inductance_uH": 144.8851967689705,
+   "efficiency": 0.8281026589658006,
+   "max_dev_pct": 1.017219887401958,
+   "rms_dev_pct": 0.20224425173751587,
+   "pitch_p1_mm": 3.2892615759642934,
+   "pitch_min_mm": 2.9636445461498515,
+   "eff_per_sqrt_ohm": 0.9080432065116841,
+   "eff2_per_uH": 0.0047330854295605605,
+   "pcg_efficiency": 0.8282710608234581
+  },
+  "z_levels24": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 24,
+    "thick": 0.0009
+   },
+   "runtime_s": 24.850805166643113,
+   "loops_per_group": [
+    48
+   ],
+   "length_m": 32.681942109191965,
+   "resistance_ohm": [
+    0.8628032716826679,
+    1.127527002767123
+   ],
+   "inductance_uH": 206.48272711060903,
+   "efficiency": 0.9922292179146439,
+   "max_dev_pct": 0.8530085015510334,
+   "rms_dev_pct": 0.15101567443782854,
+   "pitch_p1_mm": 3.2996354868924174,
+   "pitch_min_mm": 2.9332735948976745,
+   "eff_per_sqrt_ohm": 0.994636597006037,
+   "eff2_per_uH": 0.004768044449336032,
+   "pcg_efficiency": 0.9924582495273867
+  },
+  "z_levels28": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 28,
+    "thick": 0.0009
+   },
+   "runtime_s": 26.004847986157984,
+   "loops_per_group": [
+    56
+   ],
+   "length_m": 38.03876327989994,
+   "resistance_ohm": [
+    1.0042233505893583,
+    1.312337333156548
+   ],
+   "inductance_uH": 279.2539301038513,
+   "efficiency": 1.1568517211522875,
+   "max_dev_pct": 0.7209796510727953,
+   "rms_dev_pct": 0.11777694217568496,
+   "pitch_p1_mm": 3.3079390066643204,
+   "pitch_min_mm": 3.0190945661623356,
+   "eff_per_sqrt_ohm": 1.0749069087551908,
+   "eff2_per_uH": 0.004792433554060669,
+   "pcg_efficiency": 1.1571386143890965
+  },
+  "z_levels32": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 32,
+    "thick": 0.0009
+   },
+   "runtime_s": 26.936775401700288,
+   "loops_per_group": [
+    64
+   ],
+   "length_m": 43.39225641099842,
+   "resistance_ohm": [
+    1.1455555692503583,
+    1.4970328461794455
+   ],
+   "inductance_uH": 363.1667180861293,
+   "efficiency": 1.3221569308054009,
+   "max_dev_pct": 0.6642616577007445,
+   "rms_dev_pct": 0.09955175642852318,
+   "pitch_p1_mm": 3.131765654344382,
+   "pitch_min_mm": 2.5375655894676257,
+   "eff_per_sqrt_ohm": 1.1502261591532856,
+   "eff2_per_uH": 0.004813488854069978,
+   "pcg_efficiency": 1.3225012685191537
+  },
+  "z_levels36": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 36,
+    "thick": 0.0009
+   },
+   "runtime_s": 30.424117002170533,
+   "loops_per_group": [
+    72
+   ],
+   "length_m": 48.732074038610925,
+   "resistance_ohm": [
+    1.2865267546193284,
+    1.681256554332077
+   ],
+   "inductance_uH": 458.36497587602,
+   "efficiency": 1.487261053937066,
+   "max_dev_pct": 0.58295454397908,
+   "rms_dev_pct": 0.08299638271759727,
+   "pitch_p1_mm": 2.6395485264477787,
+   "pitch_min_mm": 2.1362232492728754,
+   "eff_per_sqrt_ohm": 1.2209169112299598,
+   "eff2_per_uH": 0.004825729623714283,
+   "pcg_efficiency": 1.4876703093716792
+  },
+  "z_levels40": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 40,
+    "thick": 0.0009
+   },
+   "runtime_s": 25.305219208821654,
+   "loops_per_group": [
+    80
+   ],
+   "length_m": 54.09931670934316,
+   "resistance_ohm": [
+    1.4282219611266593,
+    1.8664264264723391
+   ],
+   "inductance_uH": 564.5129646665455,
+   "efficiency": 1.6523611521925334,
+   "max_dev_pct": 0.565810000017275,
+   "rms_dev_pct": 0.07333400113055323,
+   "pitch_p1_mm": 2.3838576241601754,
+   "pitch_min_mm": 2.094299938275415,
+   "eff_per_sqrt_ohm": 1.28740572932356,
+   "eff2_per_uH": 0.004836553893652039,
+   "pcg_efficiency": 1.6528258779614822
+  },
+  "z_levels48": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 48,
+    "thick": 0.0009
+   },
+   "runtime_s": 23.29657582566142,
+   "loops_per_group": [
+    96
+   ],
+   "length_m": 64.82573287323932,
+   "resistance_ohm": [
+    1.7113993478535179,
+    2.2364877841267568
+   ],
+   "inductance_uH": 810.7475972214135,
+   "efficiency": 1.983208265311545,
+   "max_dev_pct": 0.4988911624267672,
+   "rms_dev_pct": 0.059522984003398526,
+   "pitch_p1_mm": 1.9433498600780823,
+   "pitch_min_mm": 1.3236271223219802,
+   "eff_per_sqrt_ohm": 1.4115652476866463,
+   "eff2_per_uH": 0.004851220080182244,
+   "pcg_efficiency": 1.983777669671965
+  },
+  "z_mesh30": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 30,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 4.9659918220713735,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.625868739973956,
+   "resistance_ohm": [
+    0.6501229347353125,
+    0.8495924715291016
+   ],
+   "inductance_uH": 105.5324271487598,
+   "efficiency": 0.8601825237655101,
+   "max_dev_pct": 4.9303855500958855,
+   "rms_dev_pct": 0.9564035796827252,
+   "pitch_p1_mm": 3.1946420212107136,
+   "pitch_min_mm": 2.865833111140608,
+   "eff_per_sqrt_ohm": 0.9933474612548364,
+   "eff2_per_uH": 0.007011247577473136,
+   "pcg_efficiency": 0.8608611747198724
+  },
+  "z_mesh40": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 40,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 9.364979181904346,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.619396945723974,
+   "resistance_ohm": [
+    0.6499520793671129,
+    0.8493691946274772
+   ],
+   "inductance_uH": 114.96606983090307,
+   "efficiency": 0.7994112908117702,
+   "max_dev_pct": 2.1735895958176052,
+   "rms_dev_pct": 0.4023044687881002,
+   "pitch_p1_mm": 3.107811360150748,
+   "pitch_min_mm": 2.7487267495685006,
+   "eff_per_sqrt_ohm": 0.92328955839958,
+   "eff2_per_uH": 0.0055586697259225664,
+   "pcg_efficiency": 0.7998063156410369
+  },
+  "z_mesh50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 50,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 16.170397703070194,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.63327820120062,
+   "resistance_ohm": [
+    0.6503185445116964,
+    0.8498480979414215
+   ],
+   "inductance_uH": 117.52580640985411,
+   "efficiency": 0.7768794532641654,
+   "max_dev_pct": 1.4948475049286054,
+   "rms_dev_pct": 0.26129090236533603,
+   "pitch_p1_mm": 3.309922054611293,
+   "pitch_min_mm": 3.0441258438099994,
+   "eff_per_sqrt_ohm": 0.8970132974915866,
+   "eff2_per_uH": 0.005135397095675013,
+   "pcg_efficiency": 0.7771375525106926
+  },
+  "z_mesh60": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 19.917886612005532,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.640498125870536,
+   "resistance_ohm": [
+    0.6505091505229822,
+    0.8500971853425335
+   ],
+   "inductance_uH": 118.21569304492185,
+   "efficiency": 0.7461322795582578,
+   "max_dev_pct": 1.1769093180000052,
+   "rms_dev_pct": 0.23909357930398864,
+   "pitch_p1_mm": 3.274848767861293,
+   "pitch_min_mm": 3.0083305136981338,
+   "eff_per_sqrt_ohm": 0.8613852662376558,
+   "eff2_per_uH": 0.004709301821605458,
+   "pcg_efficiency": 0.746267065543335
+  },
+  "z_mesh70": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 70,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 36.82208698708564,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.65374469654108,
+   "resistance_ohm": [
+    0.6508588599886844,
+    0.8505541920306673
+   ],
+   "inductance_uH": 119.21021381533549,
+   "efficiency": 0.7157975945760495,
+   "max_dev_pct": 0.734552290868017,
+   "rms_dev_pct": 0.17660038545475382,
+   "pitch_p1_mm": 3.2293939481565452,
+   "pitch_min_mm": 2.947562270575579,
+   "eff_per_sqrt_ohm": 0.8261428318283914,
+   "eff2_per_uH": 0.004298005850358995,
+   "pcg_efficiency": 0.7158840999026649
+  },
+  "z_mesh80": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 80,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 44.17860617302358,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.65748956065945,
+   "resistance_ohm": [
+    0.6509577244014094,
+    0.850683389842751
+   ],
+   "inductance_uH": 119.91747611312225,
+   "efficiency": 0.7030135266765188,
+   "max_dev_pct": 0.6061030275270363,
+   "rms_dev_pct": 0.15745142802127113,
+   "pitch_p1_mm": 3.2400242531170704,
+   "pitch_min_mm": 2.9762769388145562,
+   "eff_per_sqrt_ohm": 0.811326392636684,
+   "eff2_per_uH": 0.004121401106073432,
+   "pcg_efficiency": 0.7030714484938391
+  },
+  "z_mesh90": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 90,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 57.86216660076752,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.66794764431105,
+   "resistance_ohm": [
+    0.6512338178098117,
+    0.8510441937287313
+   ],
+   "inductance_uH": 120.70509478251891,
+   "efficiency": 0.6975484727239488,
+   "max_dev_pct": 0.6296827389352202,
+   "rms_dev_pct": 0.17247788386447066,
+   "pitch_p1_mm": 3.228802390018828,
+   "pitch_min_mm": 2.9740734933922712,
+   "eff_per_sqrt_ohm": 0.804848677334397,
+   "eff2_per_uH": 0.004031096389727383,
+   "pcg_efficiency": 0.6975710825892897
+  },
+  "z_smooth0": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 0,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 16.071236955933273,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.677989588868822,
+   "resistance_ohm": [
+    0.6514989251461369,
+    0.8513906408159745
+   ],
+   "inductance_uH": 118.19089265738691,
+   "efficiency": 0.7446371767130711,
+   "max_dev_pct": 1.129958134614494,
+   "rms_dev_pct": 0.23747369070159216,
+   "pitch_p1_mm": 3.2581345806777313,
+   "pitch_min_mm": 3.0462992601309598,
+   "eff_per_sqrt_ohm": 0.8590059621318032,
+   "eff2_per_uH": 0.0046914319071145304,
+   "pcg_efficiency": 0.7450628823972278
+  },
+  "z_smooth1": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 1,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 16.450733450241387,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.677989588868822,
+   "resistance_ohm": [
+    0.6514989251461369,
+    0.8513906408159745
+   ],
+   "inductance_uH": 118.19089265738691,
+   "efficiency": 0.7446371767130711,
+   "max_dev_pct": 1.129958134614494,
+   "rms_dev_pct": 0.23747369070159216,
+   "pitch_p1_mm": 3.2581345806777313,
+   "pitch_min_mm": 3.0462992601309598,
+   "eff_per_sqrt_ohm": 0.8590059621318032,
+   "eff2_per_uH": 0.0046914319071145304,
+   "pcg_efficiency": 0.7450628823972278
+  },
+  "z_smooth2": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 20.003633363172412,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.640498125870536,
+   "resistance_ohm": [
+    0.6505091505229822,
+    0.8500971853425335
+   ],
+   "inductance_uH": 118.21569304492185,
+   "efficiency": 0.7461322795582578,
+   "max_dev_pct": 1.1769093180000052,
+   "rms_dev_pct": 0.23909357930398864,
+   "pitch_p1_mm": 3.274848767861293,
+   "pitch_min_mm": 3.0083305136981338,
+   "eff_per_sqrt_ohm": 0.8613852662376558,
+   "eff2_per_uH": 0.004709301821605458,
+   "pcg_efficiency": 0.746267065543335
+  },
+  "z_smooth3": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 3,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 22.40456876717508,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.59633504302553,
+   "resistance_ohm": [
+    0.6493432451358739,
+    0.8485735589843808
+   ],
+   "inductance_uH": 118.37847328392,
+   "efficiency": 0.7497403789652893,
+   "max_dev_pct": 1.2774837231396654,
+   "rms_dev_pct": 0.2442902170445958,
+   "pitch_p1_mm": 3.3016995715037916,
+   "pitch_min_mm": 2.9947070180912667,
+   "eff_per_sqrt_ohm": 0.866327404808084,
+   "eff2_per_uH": 0.004748419372691557,
+   "pcg_efficiency": 0.7498687571754715
+  },
+  "z_smooth4": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 4,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 24.062346049118787,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.562055262401156,
+   "resistance_ohm": [
+    0.6484382589273905,
+    0.84739090655284
+   ],
+   "inductance_uH": 118.63192951393498,
+   "efficiency": 0.7553022472161629,
+   "max_dev_pct": 1.449294630307137,
+   "rms_dev_pct": 0.2578720155423261,
+   "pitch_p1_mm": 3.3307496733308195,
+   "pitch_min_mm": 2.976892434130644,
+   "eff_per_sqrt_ohm": 0.8733629742054679,
+   "eff2_per_uH": 0.0048088359262737496,
+   "pcg_efficiency": 0.7554339157361918
+  },
+  "z_smooth6": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 6,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 174.76784148579463,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 23.921067193464157,
+   "resistance_ohm": [
+    0.6315161739074537,
+    0.8252768181745135
+   ],
+   "inductance_uH": 114.6682804553688,
+   "efficiency": 0.7651506459043821,
+   "max_dev_pct": 1.8311148711315026,
+   "rms_dev_pct": 0.32997481830081976,
+   "pitch_p1_mm": 3.326152937390219,
+   "pitch_min_mm": 2.971576346656565,
+   "eff_per_sqrt_ohm": 0.8965262812461898,
+   "eff2_per_uH": 0.005105644809557985,
+   "pcg_efficiency": 0.7652742626379445
+  },
+  "z_smooth8": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 8,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 175.65134426299483,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 23.85635255208327,
+   "resistance_ohm": [
+    0.6298077073749982,
+    0.8230441630468729
+   ],
+   "inductance_uH": 115.35397319851432,
+   "efficiency": 0.7865393402013754,
+   "max_dev_pct": 2.9089515799878543,
+   "rms_dev_pct": 0.6846524823118524,
+   "pitch_p1_mm": 3.3564120509531516,
+   "pitch_min_mm": 3.0185604126682484,
+   "eff_per_sqrt_ohm": 0.922836533048266,
+   "eff2_per_uH": 0.0053630067220986075,
+   "pcg_efficiency": 0.7866623768189601
+  },
+  "z_tik100": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 100.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 22.43536014901474,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.651169104404232,
+   "resistance_ohm": [
+    0.6507908643562718,
+    0.8504653341019461
+   ],
+   "inductance_uH": 119.61203509314458,
+   "efficiency": 0.706279976743595,
+   "max_dev_pct": 0.6337330744688948,
+   "rms_dev_pct": 0.15901682011439935,
+   "pitch_p1_mm": 3.2865728958773324,
+   "pitch_min_mm": 3.0451701310205586,
+   "eff_per_sqrt_ohm": 0.8152005895886282,
+   "eff2_per_uH": 0.004170411490453129,
+   "pcg_efficiency": 0.7064248931884997
+  },
+  "z_tik1500": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 1500.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 21.69648715108633,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.650363714475475,
+   "resistance_ohm": [
+    0.6507696020621525,
+    0.850437548149404
+   ],
+   "inductance_uH": 116.95993423930346,
+   "efficiency": 0.7852722083174741,
+   "max_dev_pct": 1.6203682264570962,
+   "rms_dev_pct": 0.2907050148130093,
+   "pitch_p1_mm": 3.1907540163508545,
+   "pitch_min_mm": 2.873981063830322,
+   "eff_per_sqrt_ohm": 0.9063895989347637,
+   "eff2_per_uH": 0.005272339157562396,
+   "pcg_efficiency": 0.7854176607243833
+  },
+  "z_tik200": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 200.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 17.551928487140685,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.64125392983739,
+   "resistance_ohm": [
+    0.6505291037477071,
+    0.85012326057939
+   ],
+   "inductance_uH": 118.8454135035138,
+   "efficiency": 0.7226503471846869,
+   "max_dev_pct": 0.8675127968007061,
+   "rms_dev_pct": 0.19167956333086003,
+   "pitch_p1_mm": 3.290460766909849,
+   "pitch_min_mm": 3.046251100723346,
+   "eff_per_sqrt_ohm": 0.8342633501248777,
+   "eff2_per_uH": 0.00439414116953456,
+   "pcg_efficiency": 0.7227899087405868
+  },
+  "z_tik25": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 25.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 20.674318091012537,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.657218298654136,
+   "resistance_ohm": [
+    0.6509505630844692,
+    0.8506740313035678
+   ],
+   "inductance_uH": 121.90985752127968,
+   "efficiency": 0.692852442970823,
+   "max_dev_pct": 0.7844503251475975,
+   "rms_dev_pct": 0.21173174899621522,
+   "pitch_p1_mm": 3.2846174114368667,
+   "pitch_min_mm": 3.0215559273939188,
+   "eff_per_sqrt_ohm": 0.7996041952674069,
+   "eff2_per_uH": 0.0039377005066784255,
+   "pcg_efficiency": 0.6929688096002952
+  },
+  "z_tik3000": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 3000.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 21.26902641216293,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.647035297061187,
+   "resistance_ohm": [
+    0.6506817318424153,
+    0.850322717748611
+   ],
+   "inductance_uH": 114.63419048727863,
+   "efficiency": 0.8001612581055626,
+   "max_dev_pct": 2.215366862441014,
+   "rms_dev_pct": 0.43032330835965027,
+   "pitch_p1_mm": 3.2437854684140914,
+   "pitch_min_mm": 2.9347842740648877,
+   "eff_per_sqrt_ohm": 0.9236374381958874,
+   "eff2_per_uH": 0.005585227550798891,
+   "pcg_efficiency": 0.8002384437931683
+  },
+  "z_tik350": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 350.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 23.029738208279014,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.640498125870536,
+   "resistance_ohm": [
+    0.6505091505229822,
+    0.8500971853425335
+   ],
+   "inductance_uH": 118.21569304492185,
+   "efficiency": 0.7461322795582578,
+   "max_dev_pct": 1.1769093180000052,
+   "rms_dev_pct": 0.23909357930398864,
+   "pitch_p1_mm": 3.274848767861293,
+   "pitch_min_mm": 3.0083305136981338,
+   "eff_per_sqrt_ohm": 0.8613852662376558,
+   "eff2_per_uH": 0.004709301821605458,
+   "pcg_efficiency": 0.746267065543335
+  },
+  "z_tik50": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 50.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 22.23571150796488,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.661795241357687,
+   "resistance_ohm": [
+    0.6510713943718429,
+    0.8508319358268402
+   ],
+   "inductance_uH": 120.41580174444856,
+   "efficiency": 0.6992539187847933,
+   "max_dev_pct": 0.634847119786144,
+   "rms_dev_pct": 0.1687383559033001,
+   "pitch_p1_mm": 3.2859356543156553,
+   "pitch_min_mm": 3.0458244725336745,
+   "eff_per_sqrt_ohm": 0.8069170955558823,
+   "eff2_per_uH": 0.0040605637786108265,
+   "pcg_efficiency": 0.699392565366211
+  },
+  "z_tik700": {
+   "settings": {
+    "length": 0.4,
+    "mesh": 60,
+    "tik": 700.0,
+    "smooth": 2,
+    "axis": "z",
+    "radius": 0.1067,
+    "levels": 18,
+    "thick": 0.0009
+   },
+   "runtime_s": 21.133520216681063,
+   "loops_per_group": [
+    36
+   ],
+   "length_m": 24.65050325019143,
+   "resistance_ohm": [
+    0.6507732858050538,
+    0.8504423621316044
+   ],
+   "inductance_uH": 117.76953192175411,
+   "efficiency": 0.7714406609272182,
+   "max_dev_pct": 1.3870007858695697,
+   "rms_dev_pct": 0.25439350473288724,
+   "pitch_p1_mm": 3.3095968576417203,
+   "pitch_min_mm": 3.0461171709806543,
+   "eff_per_sqrt_ohm": 0.8904222062684202,
+   "eff2_per_uH": 0.0050532653362944545,
+   "pcg_efficiency": 0.7715855409214851
+  }
+ },
+ "series": {
+  "x_levels": [
+   [
+    12,
+    "x_levels12"
+   ],
+   [
+    16,
+    "x_levels16"
+   ],
+   [
+    20,
+    "x_levels20"
+   ],
+   [
+    24,
+    "x_levels24"
+   ],
+   [
+    28,
+    "x_levels28"
+   ],
+   [
+    32,
+    "x_levels32"
+   ],
+   [
+    36,
+    "x_levels36"
+   ],
+   [
+    40,
+    "x_levels40"
+   ],
+   [
+    48,
+    "x_levels48"
+   ]
+  ],
+  "x_mesh": [
+   [
+    30,
+    "x_mesh30"
+   ],
+   [
+    40,
+    "x_mesh40"
+   ],
+   [
+    50,
+    "x_mesh50"
+   ],
+   [
+    60,
+    "x_mesh60"
+   ],
+   [
+    70,
+    "x_mesh70"
+   ],
+   [
+    80,
+    "x_mesh80"
+   ],
+   [
+    90,
+    "x_mesh90"
+   ]
+  ],
+  "x_smooth": [
+   [
+    0,
+    "x_smooth0"
+   ],
+   [
+    1,
+    "x_smooth1"
+   ],
+   [
+    2,
+    "x_smooth2"
+   ],
+   [
+    3,
+    "x_smooth3"
+   ],
+   [
+    4,
+    "x_smooth4"
+   ],
+   [
+    6,
+    "x_smooth6"
+   ],
+   [
+    8,
+    "x_smooth8"
+   ]
+  ],
+  "x_tik": [
+   [
+    25.0,
+    "x_tik25"
+   ],
+   [
+    50.0,
+    "x_tik50"
+   ],
+   [
+    100.0,
+    "x_tik100"
+   ],
+   [
+    200.0,
+    "x_tik200"
+   ],
+   [
+    350.0,
+    "x_tik350"
+   ],
+   [
+    700.0,
+    "x_tik700"
+   ],
+   [
+    1500.0,
+    "x_tik1500"
+   ],
+   [
+    3000.0,
+    "x_tik3000"
+   ]
+  ],
+  "z_levels": [
+   [
+    12,
+    "z_levels12"
+   ],
+   [
+    16,
+    "z_levels16"
+   ],
+   [
+    20,
+    "z_levels20"
+   ],
+   [
+    24,
+    "z_levels24"
+   ],
+   [
+    28,
+    "z_levels28"
+   ],
+   [
+    32,
+    "z_levels32"
+   ],
+   [
+    36,
+    "z_levels36"
+   ],
+   [
+    40,
+    "z_levels40"
+   ],
+   [
+    48,
+    "z_levels48"
+   ]
+  ],
+  "z_mesh": [
+   [
+    30,
+    "z_mesh30"
+   ],
+   [
+    40,
+    "z_mesh40"
+   ],
+   [
+    50,
+    "z_mesh50"
+   ],
+   [
+    60,
+    "z_mesh60"
+   ],
+   [
+    70,
+    "z_mesh70"
+   ],
+   [
+    80,
+    "z_mesh80"
+   ],
+   [
+    90,
+    "z_mesh90"
+   ]
+  ],
+  "z_smooth": [
+   [
+    0,
+    "z_smooth0"
+   ],
+   [
+    1,
+    "z_smooth1"
+   ],
+   [
+    2,
+    "z_smooth2"
+   ],
+   [
+    3,
+    "z_smooth3"
+   ],
+   [
+    4,
+    "z_smooth4"
+   ],
+   [
+    6,
+    "z_smooth6"
+   ],
+   [
+    8,
+    "z_smooth8"
+   ]
+  ],
+  "z_tik": [
+   [
+    25.0,
+    "z_tik25"
+   ],
+   [
+    50.0,
+    "z_tik50"
+   ],
+   [
+    100.0,
+    "z_tik100"
+   ],
+   [
+    200.0,
+    "z_tik200"
+   ],
+   [
+    350.0,
+    "z_tik350"
+   ],
+   [
+    700.0,
+    "z_tik700"
+   ],
+   [
+    1500.0,
+    "z_tik1500"
+   ],
+   [
+    3000.0,
+    "z_tik3000"
+   ]
+  ]
+ },
+ "patterns": {
+  "x_base": {
+   "radius_mm": 94.6036640833921,
+   "points": 4134,
+   "pieces": 5
+  },
+  "x_levels12": {
+   "radius_mm": 94.60044952923778,
+   "points": 1752,
+   "pieces": 5
+  },
+  "x_levels16": {
+   "radius_mm": 94.60510412378295,
+   "points": 2352,
+   "pieces": 5
+  },
+  "x_levels20": {
+   "radius_mm": 94.5996611284057,
+   "points": 2898,
+   "pieces": 5
+  },
+  "x_levels24": {
+   "radius_mm": 94.60625627442705,
+   "points": 3473,
+   "pieces": 5
+  },
+  "x_levels28": {
+   "radius_mm": 94.6036640833921,
+   "points": 4134,
+   "pieces": 5
+  },
+  "x_levels32": {
+   "radius_mm": 94.60499283574983,
+   "points": 4708,
+   "pieces": 5
+  },
+  "x_levels36": {
+   "radius_mm": 94.60192222044248,
+   "points": 5314,
+   "pieces": 5
+  },
+  "x_levels40": {
+   "radius_mm": 94.60267321173889,
+   "points": 5908,
+   "pieces": 5
+  },
+  "x_levels48": {
+   "radius_mm": 94.6046944930574,
+   "points": 7003,
+   "pieces": 5
+  },
+  "x_mesh30": {
+   "radius_mm": 94.31533018461495,
+   "points": 3325,
+   "pieces": 1
+  },
+  "x_mesh40": {
+   "radius_mm": 94.4835029384553,
+   "points": 3842,
+   "pieces": 1
+  },
+  "x_mesh50": {
+   "radius_mm": 94.55902872796432,
+   "points": 3942,
+   "pieces": 1
+  },
+  "x_mesh60": {
+   "radius_mm": 94.6036640833921,
+   "points": 4134,
+   "pieces": 5
+  },
+  "x_mesh70": {
+   "radius_mm": 94.63011247806006,
+   "points": 4150,
+   "pieces": 5
+  },
+  "x_mesh80": {
+   "radius_mm": 94.64233886033085,
+   "points": 4030,
+   "pieces": 1
+  },
+  "x_mesh90": {
+   "radius_mm": 94.65820093528882,
+   "points": 3785,
+   "pieces": 1
+  },
+  "x_smooth0": {
+   "radius_mm": 94.62965846071646,
+   "points": 3565,
+   "pieces": 5
+  },
+  "x_smooth1": {
+   "radius_mm": 94.62965846071646,
+   "points": 3565,
+   "pieces": 5
+  },
+  "x_smooth2": {
+   "radius_mm": 94.6036640833921,
+   "points": 4134,
+   "pieces": 5
+  },
+  "x_smooth3": {
+   "radius_mm": 94.60002517353374,
+   "points": 4191,
+   "pieces": 5
+  },
+  "x_smooth4": {
+   "radius_mm": 94.60149244031788,
+   "points": 4176,
+   "pieces": 5
+  },
+  "x_tik100": {
+   "radius_mm": 94.60361135533861,
+   "points": 4084,
+   "pieces": 1
+  },
+  "x_tik1500": {
+   "radius_mm": 94.60323287455769,
+   "points": 4080,
+   "pieces": 1
+  },
+  "x_tik200": {
+   "radius_mm": 94.603456339156,
+   "points": 4102,
+   "pieces": 5
+  },
+  "x_tik25": {
+   "radius_mm": 94.60265857614073,
+   "points": 4001,
+   "pieces": 1
+  },
+  "x_tik3000": {
+   "radius_mm": 94.60109388742306,
+   "points": 4208,
+   "pieces": 1
+  },
+  "x_tik350": {
+   "radius_mm": 94.6036640833921,
+   "points": 4134,
+   "pieces": 5
+  },
+  "x_tik50": {
+   "radius_mm": 94.6031612774928,
+   "points": 4074,
+   "pieces": 1
+  },
+  "x_tik700": {
+   "radius_mm": 94.60258664005956,
+   "points": 4102,
+   "pieces": 1
+  },
+  "y_base": {
+   "radius_mm": 100.59658836193266,
+   "points": 4213,
+   "pieces": 56
+  },
+  "z_base": {
+   "radius_mm": 106.59645952120717,
+   "points": 3103,
+   "pieces": 37
+  },
+  "z_levels12": {
+   "radius_mm": 106.58797995810346,
+   "points": 2344,
+   "pieces": 25
+  },
+  "z_levels16": {
+   "radius_mm": 106.59651244049103,
+   "points": 2973,
+   "pieces": 33
+  },
+  "z_levels20": {
+   "radius_mm": 106.59436486337236,
+   "points": 3386,
+   "pieces": 41
+  },
+  "z_levels24": {
+   "radius_mm": 106.5974701498501,
+   "points": 4522,
+   "pieces": 49
+  },
+  "z_levels28": {
+   "radius_mm": 106.59441622598517,
+   "points": 5244,
+   "pieces": 57
+  },
+  "z_levels32": {
+   "radius_mm": 106.5963479151649,
+   "points": 5942,
+   "pieces": 65
+  },
+  "z_levels36": {
+   "radius_mm": 106.59627082711242,
+   "points": 6071,
+   "pieces": 73
+  },
+  "z_levels40": {
+   "radius_mm": 106.59659440075316,
+   "points": 7318,
+   "pieces": 81
+  },
+  "z_levels48": {
+   "radius_mm": 106.59819204748653,
+   "points": 8785,
+   "pieces": 97
+  },
+  "z_mesh30": {
+   "radius_mm": 106.28642298865655,
+   "points": 2222,
+   "pieces": 37
+  },
+  "z_mesh40": {
+   "radius_mm": 106.45949394805947,
+   "points": 2919,
+   "pieces": 37
+  },
+  "z_mesh50": {
+   "radius_mm": 106.54733316810254,
+   "points": 2761,
+   "pieces": 37
+  },
+  "z_mesh60": {
+   "radius_mm": 106.59645952120717,
+   "points": 3103,
+   "pieces": 37
+  },
+  "z_mesh70": {
+   "radius_mm": 106.62354216209506,
+   "points": 2914,
+   "pieces": 37
+  },
+  "z_mesh80": {
+   "radius_mm": 106.64117683625997,
+   "points": 3014,
+   "pieces": 37
+  },
+  "z_mesh90": {
+   "radius_mm": 106.6523908593474,
+   "points": 2687,
+   "pieces": 37
+  },
+  "z_smooth0": {
+   "radius_mm": 106.69230754003092,
+   "points": 2202,
+   "pieces": 37
+  },
+  "z_smooth1": {
+   "radius_mm": 106.69230754003092,
+   "points": 2202,
+   "pieces": 37
+  },
+  "z_smooth2": {
+   "radius_mm": 106.59645952120717,
+   "points": 3103,
+   "pieces": 37
+  },
+  "z_smooth3": {
+   "radius_mm": 106.59138807833887,
+   "points": 3093,
+   "pieces": 37
+  },
+  "z_smooth4": {
+   "radius_mm": 106.59039295539719,
+   "points": 3077,
+   "pieces": 37
+  },
+  "z_smooth6": {
+   "radius_mm": 106.59059829544682,
+   "points": 3094,
+   "pieces": 36
+  },
+  "z_smooth8": {
+   "radius_mm": 106.59013148114238,
+   "points": 3110,
+   "pieces": 36
+  },
+  "z_tik100": {
+   "radius_mm": 106.59792431822345,
+   "points": 3177,
+   "pieces": 37
+  },
+  "z_tik1500": {
+   "radius_mm": 106.59822027509928,
+   "points": 3515,
+   "pieces": 37
+  },
+  "z_tik200": {
+   "radius_mm": 106.59475488752146,
+   "points": 3193,
+   "pieces": 37
+  },
+  "z_tik25": {
+   "radius_mm": 106.59264107144246,
+   "points": 3236,
+   "pieces": 37
+  },
+  "z_tik3000": {
+   "radius_mm": 106.59771964582023,
+   "points": 3412,
+   "pieces": 37
+  },
+  "z_tik350": {
+   "radius_mm": 106.59645952120717,
+   "points": 3103,
+   "pieces": 37
+  },
+  "z_tik50": {
+   "radius_mm": 106.5893824739979,
+   "points": 3499,
+   "pieces": 37
+  },
+  "z_tik700": {
+   "radius_mm": 106.59152057107255,
+   "points": 3318,
+   "pieces": 37
+  }
+ },
+ "grid": [
+  "xg_l16_t100",
+  "xg_l16_t1500",
+  "xg_l16_t200",
+  "xg_l16_t350",
+  "xg_l16_t50",
+  "xg_l16_t700",
+  "xg_l20_t100",
+  "xg_l20_t1500",
+  "xg_l20_t200",
+  "xg_l20_t350",
+  "xg_l20_t50",
+  "xg_l20_t700",
+  "xg_l24_t100",
+  "xg_l24_t1500",
+  "xg_l24_t200",
+  "xg_l24_t350",
+  "xg_l24_t50",
+  "xg_l24_t700",
+  "xg_l28_t100",
+  "xg_l28_t1500",
+  "xg_l28_t200",
+  "xg_l28_t350",
+  "xg_l28_t50",
+  "xg_l28_t700",
+  "xg_l32_t100",
+  "xg_l32_t1500",
+  "xg_l32_t200",
+  "xg_l32_t350",
+  "xg_l32_t50",
+  "xg_l32_t700",
+  "xg_l40_t100",
+  "xg_l40_t1500",
+  "xg_l40_t200",
+  "xg_l40_t350",
+  "xg_l40_t50",
+  "xg_l40_t700"
+ ],
+ "baseline": {
+  "x": "x_base",
+  "z": "z_base",
+  "y": "y_base"
+ },
+ "step_mm": 0.02,
+ "offset_mm": 1000.0
+}

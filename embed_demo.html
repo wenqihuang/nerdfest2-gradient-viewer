@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viewer Embed Demo</title>
+<style>
+  /* A minimal single-file deck: one slide visible at a time, arrow keys to move. Only here to show how viewer.html
+     goes into slides; copy the two marked parts into your own deck. */
+  :root { --ink: #f2f2f4; --muted: #9a9ca6; --slide: #0b0b0d; --stage: #000000; }
+  html, body { margin: 0; height: 100%; background: var(--stage); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  .slide { position: absolute; inset: 0; margin: auto; width: min(100vw, 177.78vh); height: min(56.25vw, 100vh);
+           background: var(--slide); color: var(--ink); display: none; box-sizing: border-box; padding: 3.5% 4%; }
+  .slide.on { display: flex; flex-direction: column; }
+  h2 { margin: 0 0 1.5%; font-size: clamp(16px, 2.6vw, 40px); }
+  p { margin: 0; color: var(--muted); font-size: clamp(11px, 1.3vw, 20px); }
+  .row { flex: 1; display: flex; gap: 3%; margin-top: 2%; min-height: 0; }
+  .row > div { flex: 1; }
+  /* ---- part 1: the frame for the viewer --------------------------------------------------------------------- */
+  iframe.viewer { flex: 1.6; width: 100%; height: 100%; border: 0; border-radius: 12px; background: transparent; }
+  .count { position: fixed; right: 12px; bottom: 8px; color: #aaa; font-size: 12px; }
+</style>
+</head>
+<body>
+<section class="slide on">
+  <h2>Gradient coil: three nested formers</h2>
+  <p>Drag to turn the model. Arrow keys still move between slides after clicking into it.</p>
+  <div class="row">
+    <iframe class="viewer" src="viewer.html#view=exploded&ui=min&bg=none" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="slide">
+  <h2>Printed in nine pieces, every cut face flat on the plate</h2>
+  <div class="row">
+    <div><p>Each former is cut into three pieces to fit the printer. End pieces stand upside down and the Z pieces lean
+      3°, so the cut faces print flat without supports; ten Ø 2 mm dowels align the joints.</p></div>
+    <iframe class="viewer" src="viewer.html#view=plates&ui=0&bg=none" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="slide">
+  <h2>Field of the X coil: 0.80 mT/m/A</h2>
+  <div class="row">
+    <iframe class="viewer" src="viewer.html#view=field_x&ui=min&bg=none" loading="lazy"></iframe>
+  </div>
+</section>
+<section class="slide">
+  <h2>Full controls (tours itself when left alone)</h2>
+  <div class="row">
+    <iframe class="viewer" src="viewer.html#view=overview&tour=1" loading="lazy"></iframe>
+  </div>
+</section>
+<div class="count" id="count"></div>
+<script>
+  const slides = [...document.querySelectorAll('.slide')];
+  let i = 0;
+  function show(k) {
+    i = Math.max(0, Math.min(slides.length - 1, k));
+    slides.forEach((s, j) => s.classList.toggle('on', j === i));
+    document.getElementById('count').textContent = `${i + 1} / ${slides.length}`;
+  }
+  document.addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'PageDown', ' '].includes(e.key)) show(i + 1);
+    if (['ArrowLeft', 'PageUp'].includes(e.key)) show(i - 1);
+  });
+  show(0);
+
+  // ---- part 2: keys pressed inside a viewer come back to the deck as if pressed here ---------------------------
+  window.addEventListener('message', (e) => {
+    const d = e.data;
+    if (d && d.type === 'viewer-key') {
+      document.dispatchEvent(new KeyboardEvent('keydown', { key: d.key, code: d.code, shiftKey: d.shiftKey,
+        ctrlKey: d.ctrlKey, altKey: d.altKey, metaKey: d.metaKey, bubbles: true }));
+    }
+  });
+</script>
+</body>
+</html>

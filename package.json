@@ -1,0 +1,13 @@
+{
+  "name": "nerdfest2-gradient-viewer",
+  "private": true,
+  "description": "Interactive 3D viewer of the portableMRI NerdFest-2 gradient coil (X, Y and Z formers with end rings)",
+  "scripts": {
+    "build": "node tools/build_viewer.mjs node_modules data src index.html"
+  },
+  "devDependencies": {
+    "esbuild": "0.24.0",
+    "meshoptimizer": "0.22.0",
+    "three": "0.170.0"
+  }
+}
