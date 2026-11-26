@@ -15,7 +15,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
 
-const [nm, dataDir, srcDir, out] = process.argv.slice(2);
+const [nmArg, dataDir, srcDir, out] = process.argv.slice(2);
+const nm = path.resolve(nmArg);                            // dynamic import needs an absolute path, not a bare name
 const { MeshoptEncoder } = await import(path.join(nm, 'meshoptimizer/meshopt_encoder.module.js'));
 const esbuild = (await import(path.join(nm, 'esbuild/lib/main.js'))).default;
 await MeshoptEncoder.ready;
