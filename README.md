@@ -7,6 +7,10 @@ measurement) and runs as one self-contained HTML file with no network access.
 
 `index.html` is the built page. Open it from disk or serve the folder; GitHub Pages publishes it as is.
 
+On phones, upright screens and windows narrower than 900 px the page is laid out at 1024 x 576 and scaled to fit,
+letterboxed, so every view keeps its 16:9 layout; an upright phone also gets a button that asks to turn it (Android:
+full screen and landscape lock; elsewhere a prompt).
+
 ## Layout
 
 | Path | What |

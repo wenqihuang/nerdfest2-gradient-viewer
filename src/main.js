@@ -174,6 +174,49 @@ controls.maxDistance = 9000;                               // wide views on narr
 controls.maxPolarAngle = Math.PI * 0.56;
 controls.autoRotateSpeed = 0.7;
 
+// ---- the stage: fixed 16:9 on phones, upright screens and narrow windows ---------------------------------------------
+// There the page is laid out at 1024 x 576 and scaled to fit the window, letterboxed, so every view keeps its 16:9
+// layout. Drags arrive in screen pixels, so the orbit speeds are scaled back up; the canvas renders at the pixel size it
+// has on screen. On an upright phone a button under the stage asks to turn it.
+const stage = document.getElementById('stage');
+const rotateBtn = document.getElementById('rotate');
+const STAGE_W = 1024, STAGE_H = 576;
+let stageScale = 1, stageReady = false;
+function fitStage() {
+  const W = window.innerWidth, H = window.innerHeight;
+  const fit = W / H < 1.2 || W < 900;
+  root.dataset.fit = fit ? '1' : '0';
+  if (fit) {
+    const s = Math.min(W / STAGE_W, H / STAGE_H);
+    const x = (W - STAGE_W * s) / 2, y = (H - STAGE_H * s) / 2;
+    Object.assign(stage.style, { width: `${STAGE_W}px`, height: `${STAGE_H}px`, transform: `translate(${x}px, ${y}px) scale(${s})` });
+    stageScale = s;
+    rotateBtn.hidden = !(H > W && matchMedia('(pointer: coarse)').matches) || root.dataset.ui === '0';   // phones and tablets only
+    rotateBtn.style.top = `${Math.round(y + STAGE_H * s + 20)}px`;
+  } else {
+    stage.style.cssText = '';
+    stageScale = 1;
+    rotateBtn.hidden = true;
+  }
+  controls.rotateSpeed = controls.panSpeed = 1 / stageScale;
+  if (!stageReady || quality < 2) renderer.setPixelRatio(Math.max(1, Math.min(window.devicePixelRatio * stageScale, 2)));
+  if (stageReady) resize();
+}
+window.addEventListener('resize', fitStage);
+rotateBtn.addEventListener('click', async () => {
+  const el = document.documentElement;
+  try {                                                   // Android: full screen, then lock to landscape
+    if (el.requestFullscreen && screen.orientation && screen.orientation.lock) {
+      if (!document.fullscreenElement) await el.requestFullscreen();
+      await screen.orientation.lock('landscape');
+      return;
+    }
+  } catch (e) { /* not allowed here: ask instead */ }
+  rotateBtn.classList.add('nudge');                       // iPhone and the rest: no lock, so ask
+  rotateBtn.querySelector('span').innerHTML = 'Turn your phone sideways<small>the view turns with it</small>';
+});
+fitStage();
+
 const key = new THREE.DirectionalLight(0xfff6ea, 2.2);   // from above, a little behind the left end
 key.position.set(-300, 1000, 600);
 key.castShadow = true;
@@ -1218,17 +1261,27 @@ function goTo(name, instant = false, dur = 1100, keepCoil = false) {
   const v = { ...DEFAULTS, ...v0 };
   if (keepCoil && v.field && state.field) v.field = state.field;     // from the buttons: stay with the coil on show
   currentView = name;
+  root.dataset.view = name;
   if (ORDER.includes(name)) lastIndex = ORDER.indexOf(name);
   for (const g of document.querySelectorAll('#bar .chapter')) g.classList.toggle('open', g.dataset.views.split(',').includes(name));
   for (const b of document.querySelectorAll('#bar button.v')) {
     b.setAttribute('aria-pressed', String(b.dataset.view === name));
     if (b.dataset.view === name) {                       // centre it in the bar, scrolling the bar only (never the page)
       const bb = b.getBoundingClientRect(), rb = bar.getBoundingClientRect();
-      bar.scrollLeft += bb.left + bb.width / 2 - (rb.left + rb.width / 2);
+      bar.scrollLeft += (bb.left + bb.width / 2 - (rb.left + rb.width / 2)) / stageScale;   // screen px to layout px
     }
   }
+  fitHint();
   if (window.scrollX || window.scrollY) window.scrollTo(0, 0);   // in case anything ever scrolled the page
   for (const el of [document.documentElement, document.body]) if (el.scrollLeft || el.scrollTop) { el.scrollLeft = 0; el.scrollTop = 0; }
+  if (name === 'measure' && !MEDIA.measure) {             // the coil in the room right of the table, on any screen
+    const m = document.getElementById('measure');
+    m.hidden = false;
+    const cw = canvas.clientWidth, right = (m.offsetLeft + m.offsetWidth) / cw;   // the table's right edge, 0..1
+    const free = Math.max(0.3, 1 - right - 0.04);                                  // width left for the coil
+    v.shiftX = right + 0.02 + free / 2 - 0.5;
+    v.half = [Math.max(v.half[0], 0.5 * 620 / free * 0.94), v.half[1]];             // the coil spans ~47 % at half 620
+  }
   const to = { cam: viewCamera(v), tgt: new THREE.Vector3(...v.tgt) };
   for (const k of NUM) to[k] = v[k];
   if (!instant && meta) snapshot();
@@ -1627,12 +1680,17 @@ function placeLabels() {
   for (const c of active) {                              // keep every label on screen
     const tw = c.div.offsetWidth || 200;
     c.lx = c.dx >= 0 ? Math.min(c.lx, w - tw - 34) : Math.max(c.lx, tw + 34);
+    // on a narrow screen the clamp above can still leave the box past an edge: hold its left edge inside, 8 px clear,
+    // and bring the end of the leader line along
+    let left = c.dx >= 0 ? c.lx + 18 : c.lx - 18 - tw;
+    left = Math.max(8, Math.min(left, w - tw - 8));
+    c.lx = c.dx >= 0 ? left - 18 : left + tw + 18;
     const x = c.sx, y = c.sy, lx = c.lx, ly = c.ly;
     c.line.setAttribute('points', `${x},${y} ${lx},${ly} ${lx + (c.dx >= 0 ? 14 : -14)},${ly}`);
     c.dot.setAttribute('cx', x); c.dot.setAttribute('cy', y);
-    c.div.style.left = `${lx + (c.dx >= 0 ? 18 : -18)}px`;
+    c.div.style.left = `${left}px`;
     c.div.style.top = `${ly}px`;
-    c.div.style.transform = c.dx >= 0 ? 'translate(0, -50%)' : 'translate(-100%, -50%)';
+    c.div.style.transform = 'translate(0, -50%)';
   }
   for (const d of DIMS) {
     const a = Math.max(0, ((d.when === 'system' ? state.system : state.dims) - 0.6) / 0.4);
@@ -1914,16 +1972,26 @@ function resize() {
   const changed = Math.abs(camera.aspect - w / h) > 1e-3;
   camera.aspect = w / h;
   camera.updateProjectionMatrix();
+  fitHint();
   // a new shape (full screen, another projector): frame the view on show again for it
   if (changed && currentView && !anim) { clearTimeout(resize.t); resize.t = setTimeout(() => { if (currentView && !anim) goTo(currentView, true); }, 120); }
   request();
 }
 new ResizeObserver(resize).observe(canvas);
+stageReady = true;                                        // resize() and the quality steps exist from here on
 
 function applyShift() {
   const w = canvas.clientWidth, h = canvas.clientHeight;
   if (Math.abs(state.shiftX) < 1e-4) { if (camera.view && camera.view.enabled) camera.clearViewOffset(); return; }
   camera.setViewOffset(w, h, -state.shiftX * w, 0, w, h);
+}
+// The key hint in the bottom left corner gives way when the bar (wider with a chapter open) would run into it
+function fitHint() {
+  const hint = document.querySelector('.hint');
+  if (!hint) return;
+  hint.style.visibility = '';
+  const hb = hint.getBoundingClientRect(), bb = bar.getBoundingClientRect();
+  if (hb.width && bb.width && hb.right > bb.left - 12) hint.style.visibility = 'hidden';
 }
 // Ring lock and Assembly pages: little loops on the groups' positions along the bore (applyState puts them back)
 const smooth01 = (a, b, t) => THREE.MathUtils.smootherstep(t, a, b);
